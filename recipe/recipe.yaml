@@ -1,5 +1,5 @@
 context:
-  version: "2.1.1"
+  version: "2.1.5"
   python_min: "3.10"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fasta2a/fasta2a-${{ version }}.tar.gz
-    sha256: cec2b74a6fb14740b28c33a23fd2a59d2ce46efba3240e0124497cffab84652c
+    sha256: 68b48b0da21b1e26fca77abd783c929ae5481af6a95729f4f440bf8aa3801082
 
 build:
   number: 0
